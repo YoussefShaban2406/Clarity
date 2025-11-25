@@ -1,0 +1,146 @@
+/* Fonts */
+.inter-100 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+.inter-200 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 200;
+  font-style: normal;
+}
+.inter-300 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 300;
+  font-style: normal;
+}
+.inter-400 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 400;
+  font-style: normal;
+}
+.inter-500 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 500;
+  font-style: normal;
+}
+.inter-600 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 600;
+  font-style: normal;
+}
+.inter-700 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 700;
+  font-style: normal;
+}
+.inter-800 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 800;
+  font-style: normal;
+}
+.inter-900,h1 {
+  font-family: "Inter", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 900;
+  font-style: normal;
+}
+/* My Root */
+:root {
+  --bs-primary: #ea580c !important;
+  --bs-primary-rgb: 234, 88, 12 !important;
+}
+/* Padding Util */
+.pt-24 {
+  padding-top: 5.25rem !important;
+}
+.pb-24 {
+  padding-bottom: 5.25rem !important;
+}
+.ps-24 {
+  padding-left: 5.25rem !important;
+}
+.pe-24 {
+  padding-right: 5.25rem !important;
+}
+/* ------------------------------- */
+.pt-16 {
+  padding-top: 3.5rem !important;
+}
+.pb-16 {
+  padding-bottom: 3.5rem !important;
+}
+.ps-16 {
+  padding-left: 3.5rem !important;
+}
+.pe-16 {
+  padding-right: 3.5rem !important;
+}
+/* Init */
+h1,h2,h3,h4,h5,h6{
+    margin: 0;
+    padding: 0;
+}
+/* Colors */
+.text-gray-600{
+    color: var(--bs-gray-600);
+}
+
+.text-primary-dark{
+  color: #7c2d12;
+}
+
+/* Main Button */
+.btn-primary {
+    --bs-btn-color: var(--bs-white);
+    --bs-btn-bg: var(--bs-primary);
+    --bs-btn-border-color: none;
+    --bs-btn-hover-color: none;
+    --bs-btn-hover-bg: none;
+    --bs-btn-hover-border-color: none;
+    --bs-btn-focus-shadow-rgb: none;
+    --bs-btn-active-color: none;
+    --bs-btn-active-bg: none;
+    --bs-btn-active-border-color: none;
+    --bs-btn-active-shadow: none;
+    --bs-btn-disabled-color: none;
+    --bs-btn-disabled-bg: none;
+    --bs-btn-disabled-border-color: none;
+    transition: all 0.3s;
+}
+
+/* Secondary Button */
+.btn-secondary {
+    --bs-btn-color: var(--bs-gray-700);
+    --bs-btn-bg: transparent;
+    --bs-btn-border-color: var(--bs-gray-300);
+    --bs-btn-hover-color: var(--bs-primary);
+    --bs-btn-hover-bg: none;
+    --bs-btn-hover-border-color: var(--bs-primary);
+    --bs-btn-focus-shadow-rgb: none;
+    --bs-btn-active-color: none;
+    --bs-btn-active-bg: none;
+    --bs-btn-active-border-color: none;
+    --bs-btn-active-shadow: none;
+    --bs-btn-disabled-color: #fff;
+    --bs-btn-disabled-bg: none;
+    --bs-btn-disabled-border-color: none;
+    border-width: 2px;
+    transition: all 0.3s;
+}
+
+.smaller{
+  font-size: 0.75rem;
+}
+
+.text-yellow{
+  color: var(--bs-yellow);
+}

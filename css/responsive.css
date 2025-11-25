@@ -1,0 +1,79 @@
+/* md-screen */
+@media (min-width: 768px) {
+
+  /* Our Serivces Section */
+  .ourservices-items {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  /* Tech Stack Section */
+  .nav-card-container {
+    grid-template-columns: repeat(2, 1fr);
+    grid-template-rows: repeat(3, 1fr);
+  }
+
+  /* Our Customers say */
+  .carousel-indicators {
+    left: 50% !important;
+    top: 100% !important;
+    transform: translateX(-50%) !important;
+    margin: 0px auto !important;
+  }
+}
+
+/* lg-screen */
+@media (min-width: 992px) {
+
+  /* Hero Section */
+  .herosection-content h1 {
+    font-size: 3.313rem;
+  }
+
+  .herosection-content p {
+    font-size: 1.125rem !important;
+  }
+
+  .herosection-image-container {
+    scale: 90%;
+  }
+
+  /* Our Serivces Section */
+  .ourservices-items {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+  }
+
+  /* Tech Stack Section */
+  .nav-card-container {
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 1fr);
+  }
+
+  /* Form */
+  .form-info {
+    height: 100%;
+  }
+}
+
+/* xl-screen */
+@media (min-width: 1200px) {
+
+  /* Hero Section */
+  .herosection-content h1 {
+    font-size: 3.75rem;
+  }
+
+  .herosection-content p {
+    font-size: 1.25rem !important;
+  }
+
+  .herosection-btn-container button {
+    padding-block: 16px;
+    padding-inline: 40px;
+    font-size: 1.125rem;
+  }
+}
+
+/* xxl-screen */
+@media (min-width: 1400px) {}
